@@ -36,4 +36,4 @@ learning something new every day.
 Music and sports.
 
 ## 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/your-profile)
+www.linkedin.com/in/júlio-sousa-54b47a298
